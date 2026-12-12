@@ -1,0 +1,4 @@
+ticker,sector,start_date,end_date
+ABC,Industrials,2012-01-01,
+XYZ,Financials,2012-01-01,2022-06-30
+XYZ,Financials,2023-01-01,

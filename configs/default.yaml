@@ -1,0 +1,65 @@
+data:
+  start_date: "2014-01-01"
+  end_date: null
+  benchmark: "SPY"
+  universe_file: "data/universe.csv"
+  events_file: "data/earnings_events.csv"
+  cache_dir: "data/cache"
+  min_price: 5.0
+  min_adv_dollars: 10000000.0
+  cache_format: "parquet"
+signals:
+  momentum_skip: 21
+  momentum_12m: 252
+  momentum_6m: 126
+  reversal_lookback: 5
+  residual_lookback: 126
+  residual_skip: 21
+  volatility_lookback: 63
+  trend_fast: 50
+  trend_slow: 200
+  adv_lookback: 20
+  neutralize_by_sector: true
+  winsor_quantile: 0.02
+stacking:
+  method: "ridge"
+  horizon_days: 5
+  lookback_days: 504
+  min_ic_observations: 30
+  min_train_days: 126
+  retrain_every: 5
+  ridge_alpha: 10.0
+  elastic_net_alpha: 0.001
+  elastic_net_l1_ratio: 0.15
+  random_state: 42
+portfolio:
+  long_short: true
+  long_fraction: 0.20
+  short_fraction: 0.20
+  gross_leverage: 1.0
+  max_position_weight: 0.08
+  max_sector_gross_fraction: 0.40
+  min_universe: 20
+  rebalance_every_days: 1
+costs:
+  commission_bps: 0.5
+  slippage_bps: 1.0
+  impact_coefficient: 0.10
+risk:
+  target_volatility: 0.12
+  max_gross_leverage: 1.50
+  market_below_sma_scale: 0.65
+  high_vol_threshold: 0.35
+  high_vol_scale: 0.50
+  drawdown_stop: -0.15
+  drawdown_cooldown_days: 20
+  drawdown_recovery_level: -0.05
+  max_adv_participation: 0.01
+  borrow_annual_rate: 0.03
+  shorting_enabled: true
+  covariance_lookback: 60
+  covariance_shrinkage: 0.50
+backtest:
+  initial_capital: 1000000.0
+  annualization: 252
+  risk_free_rate: 0.0
