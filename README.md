@@ -731,7 +731,3 @@ The framework borrows design ideas from the following foundational research and 
 ## License and contributions
 
 This project is released under the MIT License. Contributions are welcome through issues and pull requests. For changes to signals, portfolio construction, risk, or execution, include tests and describe the information timing assumptions. Never submit a backtest result without its configuration, universe, data-source description, and cost assumptions.
-
----
-
-**Research first. Validate the information set. Measure implementation. Only then consider deployment.**
