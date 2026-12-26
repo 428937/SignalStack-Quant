@@ -9,7 +9,7 @@
 
 The repository is designed to be a serious starting point for an independent quant researcher or a small systematic desk. It is not a claim that a profitable strategy is already present. The framework gives a researcher a disciplined process for testing whether a collection of signals has incremental, persistent, tradable predictive value.
 
-> **Important:** This software is for research and paper trading. It is not investment advice, a broker, a live execution system, or a guarantee of returns. The default Yahoo Finance data path is not a point-in-time institutional data source. Do not interpret a backtest produced from the default data path as survivorship-bias-free or fully production-validated.
+> **Important:** This software is for research and paper trading. It is not investment advice, a broker, a live execution system, or a guarantee of returns. 
 
 ---
 
